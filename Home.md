@@ -1,7 +1,10 @@
-Welcome to the MidiFlower_wifi wiki!
+Bienvenue sur le wiki MidiFlower!
 
-In the next few weeks, we will start some documentation and tutorials on this page.
+Ce wiki contient des informations sur l'utilisation des boîtiers MidiFlower
+
+# Connexion du synthétiseur au boîtier
+[Connexion midi Bluetooth](https://github.com/crocsg/MidiFlower_wifi/wiki/Utilisation-du-Boitier-Midiflower-sur-t%C3%A9l%C3%A9phone-Android)
 
 
-Catégory
-Using standard wired Midi [https://github.com/crocsg/MidiFlower_wifi/wiki/Setting-up-wired-MIDI](https://github.com/crocsg/MidiFlower_wifi/wiki/Setting-up-wired-MIDI)
+# Connexion à l'interface web du boîtier
+[Connexion wifi et affichage de l'interface](https://github.com/crocsg/MidiFlower_wifi/wiki/Connexion-%C3%A0-l'interface-d'administration-Wifi-depuis-un-t%C3%A9l%C3%A9phone-Android)
